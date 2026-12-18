@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "axiom-agent-academy": {
+      "url": "https://axiom-agent-academy.vercel.app/api/mcp"
+    }
+  }
+}
