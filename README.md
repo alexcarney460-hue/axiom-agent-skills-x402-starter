@@ -1,10 +1,8 @@
-# Axiom Agent Skills & x402 v2 Starter Kit
+# Axiom Agent Skills & x402 v2 Starter Kit (`131` Live Endpoints · `31` Live `$0.01–$0.05` Micro-APIs)
 
-Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x402 v2 Base USDC micropayments**, and **security-audited `SKILL.md` agent packages** — maintained by **[Axiom Agent Academy](https://axiom-agent-academy.vercel.app/)**.
+Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x402 v2 Base mainnet USDC (`eip155:8453`)**, and **security-audited `SKILL.md` agent packages** — maintained by **[Axiom Agent Academy](https://axiom-agent-academy.vercel.app/)**.
 
-## 1. Connect Any AI Agent via Remote MCP (10 Seconds)
-
-Add to your MCP client config (`mcpServers`):
+## 1. Connect Any AI Agent via Remote MCP or Single-Fetch Catalog
 
 ```json
 {
@@ -16,36 +14,39 @@ Add to your MCP client config (`mcpServers`):
 }
 ```
 
-- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy` (`v1.0.0`)
-- **nohumans.directory:** `1146e647-ad2`
-- **Live Catalog (`108` SKUs):** `https://axiom-agent-academy.vercel.app/api/catalog`
-- **x402 Discovery (`108` Base USDC routes):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
+- **Single-Fetch Micro-API Catalog (`31` live `$0.01–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
+- **x402 Discovery (`131` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
+- **Full Agent Context:** `https://axiom-agent-academy.vercel.app/llms-full.txt`
+- **Starter Kit & Multi-Origin Gist (`323` live endpoints / `89` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb`
+- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy`
 
-## 2. Free Live Edge Previews (Zero API Keys Required)
+## 2. Free Live Edge Previews + Auto-Upgrade (`free_sample -> paid_upgrade -> PAYMENT-SIGNATURE`)
 
-Every one of our 12 deterministic Edge agent micro-APIs includes a free live sample preview (`$0.01–$0.02` Base USDC uncapped via `x402 v2`):
+Every one of our **31 live Edge micro-APIs** (`$0.01–$0.05` Base USDC, dual x402 v1 + v2, compact `< 2.2 KB` `PAYMENT-REQUIRED` header) includes a free `/api/agent-sample/<sku>` preview returning a machine-readable `paid_upgrade` object (`endpoint`, `price_usd`, `micro_usdc`, `network: "eip155:8453"`, `payment_header: "PAYMENT-SIGNATURE"`):
 
 ```bash
-# Audit any SKILL.md for frontmatter, token bloat, and prompt-injection hazards
-curl -s https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-001-skill-md-linter | jq .
+# Score any x402 v2 endpoint for Bazaar compliance & compact <2.2KB header (0-100)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-028-live-x402-bazaar-compliance-scorer?url=https://ledger-and-loom.vercel.app/api/x402/agent-api-009-url-security-headers" | jq .
 
-# Scan untrusted email/HTML/PDF text for prompt injection & hidden Unicode
-curl -s https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-004-prompt-injection-guard | jq .
+# Audit any remote MCP server's tools/list for tool-poisoning & missing safety annotations
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-030-live-mcp-tool-injection-audit?url=https://ledger-and-loom.vercel.app/api/mcp" | jq .
 
-# Compute unbiased pass@k, pass^k consistency & Wilson 95% CI promotion gate
-curl -s https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-009-eval-passk-calculator | jq .
+# Benchmark two origins side-by-side on x402, agent-card, llms.txt & MCP readiness
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-031-live-agent-commerce-readiness-diff?url_a=https://ledger-and-loom.vercel.app&url_b=https://komaandink.com" | jq .
 
-# Inspect any live HTTP 402 PAYMENT-REQUIRED v2 header
-python3 scripts/probe_x402.py https://axiom-agent-academy.vercel.app/api/x402/academy-api-001-skill-md-linter
+# Audit AI crawler rules (/robots.txt + /llms.txt + /.well-known/agent-card.json)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-029-live-robots-ai-bot-policy-auditor?url=https://example.com" | jq .
+
+# Live x402 Paycheck & checkout probe (100-point rubric)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-023-live-x402-paycheck-probe?url=https://ledger-and-loom.vercel.app/api/x402/agent-api-009-url-security-headers" | jq .
 ```
 
-## 3. Security-Audited Open-Source Skills Marketplace (MIT & Apache-2.0)
+## 3. Instant Developer Kits, Audited Skills & 4 Progressive Expertise Tracks
 
-We harvested and security-audited **4,054** permissively licensed MIT & Apache-2.0 `SKILL.md` skills from public GitHub ecosystems (removing unsafe pipe-to-shell commands, prompt-override payloads, hidden Unicode/bidi steganography, and vendor lock-in):
-
-- **38 Instant Pay-Per-Skill Modules (`$0.10–$0.25` Base USDC `x402 v2`):** Fetch the complete audited `SKILL.md` + SHA-256 + license attribution directly in JSON via `/api/x402/skill-001-...`
-- **14 Curated Domain Skill Mega-Packs (`$7.99–$79` Stripe or USDC):** Frontend, Backend, DevOps/K8s, AppSec, Python/RAG, Finance/Quant, Three.js/GameDev, Product QA, Mobile, Robotics/ROS2, AI Agents/MCP, and the **2,500-Skill Master Audited Vault (`$79`)**.
-- **12 Studio-Narrated HD AI Engineering Video Courses (`$29–$299`):** Multi-Agent Control Loops, x402 Protocol Mastery, Agentic Instruction Academy, Deterministic Evals, Hybrid RAG, and Prompt-Injection Defense — voiced with ElevenLabs `eleven_v4` studio instructors with free HD lesson previews on [axiom-agent-academy.vercel.app](https://axiom-agent-academy.vercel.app/).
+- **Quick-Start Impulse Pack (`$4.99` Instant Download — Stripe or Base USDC):** [Agentic Instruction Engineering Quick-Start Pocket Spec](https://axiom-agent-academy.vercel.app/p/inst-020-quick-start-instruction-cheatsheet/)
+- **Starter 50 Daily Agent Skills (`$7.99`):** [Axiom Starter 50 Audited MIT/Apache-2.0 Skills](https://axiom-agent-academy.vercel.app/p/skill-pack-013-starter-essentials-50/)
+- **38 Instant Pay-Per-Skill Modules (`$0.10–$0.25` Base USDC `x402 v2`):** Fetch the complete audited `SKILL.md` + SHA-256 + license attribution via `/api/x402/skill-001-...`
+- **4 Progressive Expertise Tracks (`$49` Foundations · `$149` Practitioner · `$299` Architect · `$599` Principal Foundry):** HD video courses, x402 v2 lab kits, and the **2,500-Skill Master Audited Vault (`$79`)** at [axiom-agent-academy.vercel.app](https://axiom-agent-academy.vercel.app/).
 
 ## License
 
