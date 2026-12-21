@@ -1,4 +1,4 @@
-# Axiom Agent Skills & x402 v2 Starter Kit (`136` Live Endpoints · `36` Live `$0.01–$0.05` Micro-APIs)
+# Axiom Agent Skills & x402 v2 Starter Kit (`137` Live Endpoints · `37` Live `$0.01–$0.05` Micro-APIs)
 
 Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x402 v2 Base mainnet USDC (`eip155:8453`)**, and **security-audited `SKILL.md` agent packages** — maintained by **[Axiom Agent Academy](https://axiom-agent-academy.vercel.app/)**.
 
@@ -14,17 +14,20 @@ Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x
 }
 ```
 
-- **Single-Fetch Micro-API Catalog (`36` live `$0.01–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
-- **x402 Discovery (`136` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
+- **Single-Fetch Micro-API Catalog (`37` live `$0.01–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
+- **x402 Discovery (`137` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
 - **Full Agent Context:** `https://axiom-agent-academy.vercel.app/llms-full.txt`
-- **Starter Kit & Multi-Origin Gist (`334` live endpoints / `100` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb`
-- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.4.0`
+- **Starter Kit & Multi-Origin Gist (`336` live endpoints / `102` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb`
+- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.5.0`
 
 ## 2. Free Live Edge Previews + Auto-Upgrade (`free_sample -> paid_upgrade -> PAYMENT-SIGNATURE`)
 
-Every one of our **36 live Edge micro-APIs** (`$0.01–$0.05` Base USDC, dual x402 v1 + v2, compact `< 2.2 KB` `PAYMENT-REQUIRED` header) includes a free `/api/agent-sample/<sku>` preview returning a machine-readable `paid_upgrade` object (`endpoint`, `price_usd`, `micro_usdc`, `network: "eip155:8453"`, `payment_header: "PAYMENT-SIGNATURE"`):
+Every one of our **37 live Edge micro-APIs** (`$0.01–$0.05` Base USDC, dual x402 v1 + v2, compact `< 2.2 KB` `PAYMENT-REQUIRED` header) includes a free `/api/agent-sample/<sku>` preview returning a machine-readable `paid_upgrade` object (`endpoint`, `price_usd`, `micro_usdc`, `network: "eip155:8453"`, `payment_header: "PAYMENT-SIGNATURE"`):
 
 ```bash
+# Audit any remote MCP server against full MCP 2025-03-26 Streamable HTTP (tools + resources + prompts + strict 202 + ping)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-037-live-mcp-full-protocol-conformance-audit?url=https://axiom-agent-academy.vercel.app/api/mcp" | jq .
+
 # Audit all 7 AI-agent discovery surfaces in 1 call (agent-card, MCP server-card, x402, llms.txt, OpenAPI, robots, security.txt)
 curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-036-live-agent-discovery-matrix-audit?url=https://axiom-agent-academy.vercel.app" | jq .
 
