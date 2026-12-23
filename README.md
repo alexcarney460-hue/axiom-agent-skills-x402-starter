@@ -1,4 +1,4 @@
-# Axiom Agent Skills & x402 v2 Starter Kit (`143` Live Endpoints · `43` Live `$0.01–$0.05` Micro-APIs)
+# Axiom Agent Skills & x402 v2 Starter Kit (`146` Live Endpoints · `46` Live `$0.005–$0.05` Micro-APIs)
 
 Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x402 v2 Base mainnet USDC (`eip155:8453`)**, and **security-audited `SKILL.md` agent packages** — maintained by **[Axiom Agent Academy](https://axiom-agent-academy.vercel.app/)**.
 
@@ -14,17 +14,27 @@ Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x
 }
 ```
 
-- **Single-Fetch Micro-API Catalog (`43` live `$0.01–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
-- **x402 Discovery (`143` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
+- **Single-Fetch Micro-API Catalog (`46` live `$0.005–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
+- **x402 Discovery (`146` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
 - **Full Agent Context:** `https://axiom-agent-academy.vercel.app/llms-full.txt`
-- **Starter Kit & Multi-Origin Gist (`351` live endpoints / `117` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb`
-- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.10.0`
+- **Starter Kit & Multi-Origin Gist (`356` live endpoints / `122` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb`
+- **Interactive Live API Playground:** `https://axiom-agent-academy.vercel.app/#live-playground`
+- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.11.0`
 
 ## 2. Free Live Edge Previews + Auto-Upgrade (`free_sample -> paid_upgrade -> PAYMENT-SIGNATURE`)
 
-Every one of our **43 live Edge micro-APIs** (`$0.01–$0.05` Base USDC, dual x402 v1 + v2, compact `< 2.2 KB` `PAYMENT-REQUIRED` header) includes a free `/api/agent-sample/<sku>` preview returning a machine-readable `paid_upgrade` object (`endpoint`, `price_usd`, `micro_usdc`, `network: "eip155:8453"`, `payment_header: "PAYMENT-SIGNATURE"`):
+Every one of our **46 live Edge micro-APIs** (`$0.005–$0.05` Base USDC, dual x402 v1 + v2, compact `< 2.2 KB` `PAYMENT-REQUIRED` header) includes a free `/api/agent-sample/<sku>` preview returning a machine-readable `paid_upgrade` object (`endpoint`, `price_usd`, `micro_usdc`, `network: "eip155:8453"`, `payment_header: "PAYMENT-SIGNATURE"`):
 
 ```bash
+# Live Google OSV.dev CVE & npm/PyPI Supply-Chain Package Vulnerability Audit ($0.005 Base USDC)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-044-live-osv-cve-package-vuln-audit?package=lodash&ecosystem=npm&version=4.17.20" | jq .
+
+# Live Polymarket Gamma Prediction Market Implied Odds, 24h Volume & Spread Feed ($0.006 Base USDC)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-045-live-polymarket-prediction-odds?q=bitcoin&limit=5" | jq .
+
+# Live US Treasury Fiscal Data Yield Rates, Curve Spread & National Debt Macro Pulse ($0.007 Base USDC)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-046-live-us-treasury-macro-rates-pulse?security=all&limit=10" | jq .
+
 # Live arXiv AI/LLM/Agent Paper Search & Structured Abstract Digest (zero API key)
 curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-042-live-arxiv-ai-paper-radar?q=agentic+ai+OR+mcp" | jq .
 
