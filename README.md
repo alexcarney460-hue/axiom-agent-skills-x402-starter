@@ -1,4 +1,4 @@
-# Axiom Agent Skills & x402 v2 Starter Kit (`182` Live Endpoints · `82` Live `$0.005–$0.05` Micro-APIs)
+# Axiom Agent Skills & x402 v2 Starter Kit (`186` Live Endpoints · `86` Live `$0.005–$0.05` Micro-APIs)
 
 Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x402 v2 Base mainnet USDC (`eip155:8453`)**, and **security-audited `SKILL.md` agent packages** — maintained by **[Axiom Agent Academy](https://axiom-agent-academy.vercel.app/)**.
 
@@ -14,18 +14,30 @@ Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x
 }
 ```
 
-- **Single-Fetch Micro-API Catalog (`82` live `$0.005–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
-- **x402 Discovery (`182` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
+- **Single-Fetch Micro-API Catalog (`86` live `$0.005–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
+- **x402 Discovery (`186` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
 - **Full Agent Context:** `https://axiom-agent-academy.vercel.app/llms-full.txt`
-- **Starter Kit & Multi-Origin Gist (`392` live endpoints / `158` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb`
+- **Starter Kit & Multi-Origin Gist (`396` live endpoints / `162` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb`
 - **Interactive Live API Playground:** `https://axiom-agent-academy.vercel.app/#live-playground`
-- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.20.0`
+- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.21.0`
 
 ## 2. Free Live Edge Previews + Auto-Upgrade (`free_sample -> paid_upgrade -> PAYMENT-SIGNATURE`)
 
-Every one of our **82 live Edge micro-APIs** (`$0.005–$0.05` Base USDC, dual x402 v1 + v2, compact `< 2.2 KB` `PAYMENT-REQUIRED` header) includes a free `/api/agent-sample/<sku>` preview returning a machine-readable `paid_upgrade` object (`endpoint`, `price_usd`, `micro_usdc`, `network: "eip155:8453"`, `payment_header: "PAYMENT-SIGNATURE"`):
+Every one of our **86 live Edge micro-APIs** (`$0.005–$0.05` Base USDC, dual x402 v1 + v2, compact `< 2.2 KB` `PAYMENT-REQUIRED` header) includes a free `/api/agent-sample/<sku>` preview returning a machine-readable `paid_upgrade` object (`endpoint`, `price_usd`, `micro_usdc`, `network: "eip155:8453"`, `payment_header: "PAYMENT-SIGNATURE"`):
 
 ```bash
+# Live endoflife.date Software EOL, LTS & Security Support Lifecycle Oracle ($0.0089 Base USDC)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-083-live-software-eol-lts-lifecycle-oracle?product=python" | jq .
+
+# Live DeFiLlama Multi-Chain EVM/SPL Token Contract Price & Momentum Oracle ($0.0090 Base USDC)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-084-live-multichain-token-contract-price-oracle?coins=base:0x4200000000000000000000000000000000000006,coingecko:bitcoin" | jq .
+
+# Live Zero-Key Statuspage v2 Cloud & AI Infrastructure Outage Radar ($0.0091 Base USDC)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-085-live-cloud-ai-infra-status-outage-radar?providers=all" | jq .
+
+# Live DexScreener DEX Liquidity, 24h Volume & Buy/Sell Orderflow Bias Scanner ($0.0092 Base USDC)
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-086-live-dexscreener-liquidity-orderflow-scanner?q=WETH+USDC" | jq .
+
 # Live FIRST.org EPSS 30-Day CVE Exploit Probability & Patch Risk Oracle ($0.0085 Base USDC)
 curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-079-live-epss-cve-exploit-probability-oracle?cves=CVE-2024-3094,CVE-2021-44228,CVE-2023-44487" | jq .
 
