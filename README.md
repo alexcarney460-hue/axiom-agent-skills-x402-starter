@@ -1,4 +1,4 @@
-# Axiom Agent Skills & x402 v2 Starter Kit (`186` Live Endpoints · `86` Live `$0.005–$0.05` Micro-APIs)
+# Axiom Agent Skills & x402 v2 Starter Kit (`190` Live Endpoints · `86` Live `$0.005–$0.05` Micro-APIs)
 
 Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x402 v2 Base mainnet USDC (`eip155:8453`)**, and **security-audited `SKILL.md` agent packages** — maintained by **[Axiom Agent Academy](https://axiom-agent-academy.vercel.app/)**.
 
@@ -15,15 +15,15 @@ Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x
 ```
 
 - **Single-Fetch Micro-API Catalog (`86` live `$0.005–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
-- **x402 Discovery (`186` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
+- **x402 Discovery (`190` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
 - **Full Agent Context:** `https://axiom-agent-academy.vercel.app/llms-full.txt`
-- **Starter Kit & Multi-Origin Gist (`396` live endpoints / `162` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb`
+- **Starter Kit & Multi-Origin Gist (`400` live endpoints / `166` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb`
 - **Interactive Live API Playground:** `https://axiom-agent-academy.vercel.app/#live-playground`
-- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.21.0`
+- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.22.0`
 
 ## 2. Free Live Edge Previews + Auto-Upgrade (`free_sample -> paid_upgrade -> PAYMENT-SIGNATURE`)
 
-Every one of our **86 live Edge micro-APIs** (`$0.005–$0.05` Base USDC, dual x402 v1 + v2, compact `< 2.2 KB` `PAYMENT-REQUIRED` header) includes a free `/api/agent-sample/<sku>` preview returning a machine-readable `paid_upgrade` object (`endpoint`, `price_usd`, `micro_usdc`, `network: "eip155:8453"`, `payment_header: "PAYMENT-SIGNATURE"`):
+Every one of our **90 live Edge micro-APIs** (`$0.005–$0.05` Base USDC, dual x402 v1 + v2, compact `< 2.2 KB` `PAYMENT-REQUIRED` header) includes a free `/api/agent-sample/<sku>` preview returning a machine-readable `paid_upgrade` object (`endpoint`, `price_usd`, `micro_usdc`, `network: "eip155:8453"`, `payment_header: "PAYMENT-SIGNATURE"`):
 
 ```bash
 # Live endoflife.date Software EOL, LTS & Security Support Lifecycle Oracle ($0.0089 Base USDC)
@@ -217,3 +217,14 @@ curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-023
 ## License
 
 Starter scripts and documentation in this repository are released under the **MIT License**.
+
+### Latest Wave 75 Sub-Penny Feeds ($0.0093–$0.0096)
+- `academy-api-087-live-huggingface-model-safetensors-audit` (`$0.0093`) — Live Hugging Face Hub safetensors parameter count, dtype breakdown, license & open-weight deployability audit
+- `academy-api-088-live-arxiv-ai-paper-signal-extractor` (`$0.0094`) — Live arXiv Atom API paper metadata, authors, categories, PDF links & signal extraction with failover
+- `academy-api-089-live-eth-base-rpc-gas-block-oracle` (`$0.0095`) — Live concurrent Base + Ethereum JSON-RPC block heights, finality lag, gwei gas price & USDC transfer ETH cost
+- `academy-api-090-live-hackernews-tech-velocity-radar` (`$0.0096`) — Live Hacker News Algolia story velocity, points, comments & engineering topic trend radar
+
+### Daily AI News & Newsletters
+- **Pine Wire Daily AI Brief (Episodes + RSS):** https://pine-wire-ai.vercel.app/
+- **Axiom Agent Systems Dispatch:** https://axiom-agent-academy.vercel.app/newsletter/
+- **Ledger & Loom Zero-Subscription Brief:** https://ledger-and-loom.vercel.app/newsletter/
