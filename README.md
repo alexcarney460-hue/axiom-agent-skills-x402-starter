@@ -1,4 +1,4 @@
-# Axiom Agent Skills & x402 v2 Starter Kit (`190` Live Endpoints · `86` Live `$0.005–$0.05` Micro-APIs)
+# Axiom Agent Skills & x402 v2 Starter Kit (`194` Live Endpoints · `94` Live `$0.005–$0.05` Micro-APIs)
 
 Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x402 v2 Base mainnet USDC (`eip155:8453`)**, and **security-audited `SKILL.md` agent packages** — maintained by **[Axiom Agent Academy](https://axiom-agent-academy.vercel.app/)**.
 
@@ -14,12 +14,12 @@ Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x
 }
 ```
 
-- **Single-Fetch Micro-API Catalog (`86` live `$0.005–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
-- **x402 Discovery (`190` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
+- **Single-Fetch Micro-API Catalog (`94` live `$0.005–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
+- **x402 Discovery (`194` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
 - **Full Agent Context:** `https://axiom-agent-academy.vercel.app/llms-full.txt`
 - **Starter Kit & Multi-Origin Gist (`400` live endpoints / `166` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4326cb5120efb`
 - **Interactive Live API Playground:** `https://axiom-agent-academy.vercel.app/#live-playground`
-- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.22.0`
+- **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.23.0`
 
 ## 2. Free Live Edge Previews + Auto-Upgrade (`free_sample -> paid_upgrade -> PAYMENT-SIGNATURE`)
 
@@ -228,3 +228,12 @@ Starter scripts and documentation in this repository are released under the **MI
 - **Pine Wire Daily AI Brief (Episodes + RSS):** https://pine-wire-ai.vercel.app/
 - **Axiom Agent Systems Dispatch:** https://axiom-agent-academy.vercel.app/newsletter/
 - **Ledger & Loom Zero-Subscription Brief:** https://ledger-and-loom.vercel.app/newsletter/
+
+## Wave 76 New Sub-Penny Micro-APIs (`$0.0097–$0.00995` Base USDC)
+
+| SKU | Price (Base USDC) | Live Capability | Free Sample (`paid_upgrade`) |
+| --- | --- | --- | --- |
+| `academy-api-091-live-npm-pypi-crate-supply-chain-audit` | `$0.0097` | Live npm, PyPI & crates.io package health, downloads & supply-chain grade | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-091-live-npm-pypi-crate-supply-chain-audit?ecosystem=npm&pkg=zod) |
+| `academy-api-092-live-github-release-bus-factor-oracle` | `$0.0098` | Live GitHub repo stars, release freshness, archived status & bus-factor grade | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-092-live-github-release-bus-factor-oracle?repo=vercel/next.js) |
+| `academy-api-093-live-stablecoin-peg-chain-supply-monitor` | `$0.0099` | Live DeFiLlama stablecoin peg bps deviation & Base/Ethereum/Solana supply | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-093-live-stablecoin-peg-chain-supply-monitor?symbol=USDC) |
+| `academy-api-094-live-dns-tls-email-dmarc-security-grader` | `$0.00995` | Concurrent Cloudflare DoH SPF, DMARC, CAA, MX & IPv4/IPv6 email security grader | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-094-live-dns-tls-email-dmarc-security-grader?domain=github.com) |
