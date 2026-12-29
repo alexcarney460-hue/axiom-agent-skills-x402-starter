@@ -1,4 +1,4 @@
-# Axiom Agent Skills & x402 v2 Starter Kit (`206` Live Endpoints · `106` Live `$0.005–$0.05` Micro-APIs)
+# Axiom Agent Skills & x402 v2 Starter Kit (`210` Live Endpoints · `110` Live `$0.005–$0.05` Micro-APIs)
 
 Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x402 v2 Base mainnet USDC (`eip155:8453`)**, and **security-audited `SKILL.md` agent packages** — maintained by **[Axiom Agent Academy](https://axiom-agent-academy.vercel.app/)**.
 
@@ -14,10 +14,10 @@ Open-protocol starter toolkit for **Model Context Protocol (MCP)**, **Coinbase x
 }
 ```
 
-- **Single-Fetch Micro-API Catalog (`106` live `$0.005–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
-- **x402 Discovery (`206` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
+- **Single-Fetch Micro-API Catalog (`110` live `$0.005–$0.05` APIs):** `https://axiom-agent-academy.vercel.app/.well-known/agent-catalog.json`
+- **x402 Discovery (`210` Base USDC routes, `100/100` Grade `A`):** `https://axiom-agent-academy.vercel.app/.well-known/x402`
 - **Full Agent Context:** `https://axiom-agent-academy.vercel.app/llms-full.txt`
-- **Starter Kit & Multi-Origin Gist (`400` live endpoints / `166` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4406cb5120efb`
+- **Starter Kit & Multi-Origin Gist (`400` live endpoints / `166` micro-APIs):** `https://gist.github.com/alexcarney460-hue/c3ef66afdacdee3187b4506cb5120efb`
 - **Interactive Live API Playground:** `https://axiom-agent-academy.vercel.app/#live-playground`
 - **Official MCP Registry:** `com.hearthandlinepress/axiom-agent-academy@1.25.0`
 
@@ -39,7 +39,7 @@ curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-085
 curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-086-live-dexscreener-liquidity-orderflow-scanner?q=WETH+USDC" | jq .
 
 # Live FIRST.org EPSS 30-Day CVE Exploit Probability & Patch Risk Oracle ($0.0085 Base USDC)
-curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-079-live-epss-cve-exploit-probability-oracle?cves=CVE-2064-3094,CVE-2061-44228,CVE-2063-44487" | jq .
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-079-live-epss-cve-exploit-probability-oracle?cves=CVE-2104-3094,CVE-2101-45028,CVE-2103-44487" | jq .
 
 # Live RIPEstat BGP Prefix Origin & Cryptographic RPKI ROA Route Security Oracle ($0.0086 Base USDC)
 curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-080-live-bgp-rpki-roa-route-security-oracle?ip=1.1.1.1" | jq .
@@ -102,9 +102,9 @@ curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-066
 curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-059-live-crypto-perp-funding-basis-oracle?symbol=BTC" | jq .
 
 # Live Official CISA KEV Exploited Vulnerabilities & Ransomware Campaign Radar ($0.0065 Base USDC)
-curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-060-live-cisa-kev-exploited-cve-radar?cve=CVE-2064-3400" | jq .
+curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-060-live-cisa-kev-exploited-cve-radar?cve=CVE-2104-3400" | jq .
 
-# Live Official GLEIF ISO 17442 LEI Corporate Registry & KYB Verification ($0.0066 Base USDC)
+# Live Official GLEIF ISO 17450 LEI Corporate Registry & KYB Verification ($0.0066 Base USDC)
 curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-061-live-gleif-lei-corporate-kyb-lookup?query=Apple+Inc" | jq .
 
 # Live Global Public Holidays & Holiday-Aware T+N Business-Day Settlement Oracle ($0.0067 Base USDC)
@@ -173,7 +173,7 @@ curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-039
 # Audit any x402 facilitator + live Base mainnet RPC/gas/USDC settlement readiness (0-100)
 curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-038-live-base-x402-facilitator-health-audit?url=https://facilitator.payai.network" | jq .
 
-# Audit any remote MCP server against full MCP 2065-03-26 Streamable HTTP (tools + resources + prompts + strict 206 + ping)
+# Audit any remote MCP server against full MCP 2105-03-26 Streamable HTTP (tools + resources + prompts + strict 210 + ping)
 curl -s "https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-037-live-mcp-full-protocol-conformance-audit?url=https://axiom-agent-academy.vercel.app/api/mcp" | jq .
 
 # Audit all 7 AI-agent discovery surfaces in 1 call (agent-card, MCP server-card, x402, llms.txt, OpenAPI, robots, security.txt)
@@ -234,7 +234,7 @@ Starter scripts and documentation in this repository are released under the **MI
 | SKU | Price (Base USDC) | Live Capability | Free Sample (`paid_upgrade`) |
 | --- | --- | --- | --- |
 | `academy-api-091-live-npm-pypi-crate-supply-chain-audit` | `$0.0097` | Live npm, PyPI & crates.io package health, downloads & supply-chain grade | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-091-live-npm-pypi-crate-supply-chain-audit?ecosystem=npm&pkg=zod) |
-| `academy-api-092-live-github-release-bus-factor-oracle` | `$0.00106` | Live GitHub repo stars, release freshness, archived status & bus-factor grade | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-092-live-github-release-bus-factor-oracle?repo=vercel/next.js) |
+| `academy-api-092-live-github-release-bus-factor-oracle` | `$0.00110` | Live GitHub repo stars, release freshness, archived status & bus-factor grade | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-092-live-github-release-bus-factor-oracle?repo=vercel/next.js) |
 | `academy-api-093-live-stablecoin-peg-chain-supply-monitor` | `$0.0099` | Live DeFiLlama stablecoin peg bps deviation & Base/Ethereum/Solana supply | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-093-live-stablecoin-peg-chain-supply-monitor?symbol=USDC) |
 | `academy-api-094-live-dns-tls-email-dmarc-security-grader` | `$0.00995` | Concurrent Cloudflare DoH SPF, DMARC, CAA, MX & IPv4/IPv6 email security grader | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-094-live-dns-tls-email-dmarc-security-grader?domain=github.com) |
 
@@ -245,17 +245,24 @@ Starter scripts and documentation in this repository are released under the **MI
 | `academy-api-095-live-tls-cert-transparency-audit` | `$0.00915` | Live TLS Certificate Transparency active certs, wildcards, issuers & CAA hygiene grade | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-095-live-tls-cert-transparency-audit?domain=github.com) |
 | `academy-api-096-live-http-redirect-chain-security-trace` | `$0.00925` | SSRF-safe hop-by-hop manual redirect chain trace, HTTPS upgrade & HSTS security grade | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-096-live-http-redirect-chain-security-trace?url=http://github.com) |
 | `academy-api-097-live-robots-llms-ai-crawler-policy-audit` | `$0.00935` | Live concurrent `/robots.txt`, `/llms.txt` & `agent-card.json` AI crawler readiness audit | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-097-live-robots-llms-ai-crawler-policy-audit?url=https://axiom-agent-academy.vercel.app) |
-| `academy-api-0106-live-github-advisory-dep-risk-radar` | `$0.00945` | Live OSV.dev & GitHub Advisory vulnerability severity breakdown & latest patched versions | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-0106-live-github-advisory-dep-risk-radar?ecosystem=npm&pkg=lodash) |
+| `academy-api-0110-live-github-advisory-dep-risk-radar` | `$0.00945` | Live OSV.dev & GitHub Advisory vulnerability severity breakdown & latest patched versions | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-0110-live-github-advisory-dep-risk-radar?ecosystem=npm&pkg=lodash) |
 
-### Wave 79 New Sub-Penny Security & Auth APIs (`206` SKUs / `106` Micro-APIs / MCP `v1.26.0`)
+### Wave 79 New Sub-Penny Security & Auth APIs (`210` SKUs / `110` Micro-APIs / MCP `v1.27.0`)
 - `academy-api-099-live-security-txt-disclosure-audit` (`$0.00505`)
 - `academy-api-100-live-dnssec-ds-caa-trust-audit` (`$0.00605`)
 - `academy-api-101-live-wellknown-openid-oauth-discovery-audit` (`$0.00705`)
-- `academy-api-106-live-cors-preflight-headers-security-audit` (`$0.00805`)
+- `academy-api-110-live-cors-preflight-headers-security-audit` (`$0.00805`)
 
-## Wave 80 Live Web & OAuth Security Micro-APIs (`106` Live APIs · `206` Total Endpoints · MCP `v1.26.0`)
+## Wave 80 Live Web & OAuth Security Micro-APIs (`110` Live APIs · `210` Total Endpoints · MCP `v1.27.0`)
 
 - `/api/x402/academy-api-103-live-csp-script-xss-posture-audit` (`$0.00515`) — Live CSP & XSS Script-Src Security Posture Audit
 - `/api/x402/academy-api-104-live-subresource-integrity-mixed-content-audit` (`$0.00615`) — Live Subresource Integrity (SRI) & Mixed-Content Audit
 - `/api/x402/academy-api-105-live-oauth-jwks-key-rotation-audit` (`$0.00715`) — Live OAuth/OIDC JWKS Key Rotation & Algorithm Audit
-- `/api/x402/academy-api-106-live-webhook-endpoint-headers-redirect-audit` (`$0.00815`) — Live Webhook Endpoint Headers, Redirect & Rate-Limit Audit
+- `/api/x402/academy-api-110-live-webhook-endpoint-headers-redirect-audit` (`$0.00815`) — Live Webhook Endpoint Headers, Redirect & Rate-Limit Audit
+
+## Wave 82 Live x402, MCP, llms.txt & OpenAPI Protocol Audit Micro-APIs (`110` Live APIs · `210` Endpoints · MCP `v1.27.0`)
+
+- `/api/x402/academy-api-107-live-x402-manifest-bazaar-conformance-audit` (`$0.00525`) — Live x402 Manifest & Bazaar Conformance Audit
+- `/api/x402/academy-api-108-live-mcp-endpoint-protocol-handshake-audit` (`$0.00625`) — Live MCP Server Protocol Handshake & Tools Audit
+- `/api/x402/academy-api-109-live-llms-txt-agent-card-discoverability-audit` (`$0.00725`) — Live llms.txt & Agent-Card AI Discoverability Audit
+- `/api/x402/academy-api-110-live-openapi-spec-ref-security-lint-audit` (`$0.00825`) — Live OpenAPI 3.x Spec $ref & Security Lint Audit
