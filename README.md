@@ -247,22 +247,29 @@ Starter scripts and documentation in this repository are released under the **MI
 | `academy-api-097-live-robots-llms-ai-crawler-policy-audit` | `$0.00935` | Live concurrent `/robots.txt`, `/llms.txt` & `agent-card.json` AI crawler readiness audit | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-097-live-robots-llms-ai-crawler-policy-audit?url=https://axiom-agent-academy.vercel.app) |
 | `academy-api-0110-live-github-advisory-dep-risk-radar` | `$0.00945` | Live OSV.dev & GitHub Advisory vulnerability severity breakdown & latest patched versions | [Sample](https://axiom-agent-academy.vercel.app/api/agent-sample/academy-api-0110-live-github-advisory-dep-risk-radar?ecosystem=npm&pkg=lodash) |
 
-### Wave 79 New Sub-Penny Security & Auth APIs (`210` SKUs / `110` Micro-APIs / MCP `v1.27.0`)
+### Wave 79 New Sub-Penny Security & Auth APIs (`210` SKUs / `110` Micro-APIs / MCP `v1.28.0`)
 - `academy-api-099-live-security-txt-disclosure-audit` (`$0.00505`)
 - `academy-api-100-live-dnssec-ds-caa-trust-audit` (`$0.00605`)
 - `academy-api-101-live-wellknown-openid-oauth-discovery-audit` (`$0.00705`)
 - `academy-api-110-live-cors-preflight-headers-security-audit` (`$0.00805`)
 
-## Wave 80 Live Web & OAuth Security Micro-APIs (`110` Live APIs · `210` Total Endpoints · MCP `v1.27.0`)
+## Wave 80 Live Web & OAuth Security Micro-APIs (`110` Live APIs · `210` Total Endpoints · MCP `v1.28.0`)
 
 - `/api/x402/academy-api-103-live-csp-script-xss-posture-audit` (`$0.00515`) — Live CSP & XSS Script-Src Security Posture Audit
 - `/api/x402/academy-api-104-live-subresource-integrity-mixed-content-audit` (`$0.00615`) — Live Subresource Integrity (SRI) & Mixed-Content Audit
 - `/api/x402/academy-api-105-live-oauth-jwks-key-rotation-audit` (`$0.00715`) — Live OAuth/OIDC JWKS Key Rotation & Algorithm Audit
 - `/api/x402/academy-api-110-live-webhook-endpoint-headers-redirect-audit` (`$0.00815`) — Live Webhook Endpoint Headers, Redirect & Rate-Limit Audit
 
-## Wave 82 Live x402, MCP, llms.txt & OpenAPI Protocol Audit Micro-APIs (`110` Live APIs · `210` Endpoints · MCP `v1.27.0`)
+## Wave 82 Live x402, MCP, llms.txt & OpenAPI Protocol Audit Micro-APIs (`110` Live APIs · `210` Endpoints · MCP `v1.28.0`)
 
 - `/api/x402/academy-api-107-live-x402-manifest-bazaar-conformance-audit` (`$0.00525`) — Live x402 Manifest & Bazaar Conformance Audit
 - `/api/x402/academy-api-108-live-mcp-endpoint-protocol-handshake-audit` (`$0.00625`) — Live MCP Server Protocol Handshake & Tools Audit
 - `/api/x402/academy-api-109-live-llms-txt-agent-card-discoverability-audit` (`$0.00725`) — Live llms.txt & Agent-Card AI Discoverability Audit
 - `/api/x402/academy-api-110-live-openapi-spec-ref-security-lint-audit` (`$0.00825`) — Live OpenAPI 3.x Spec $ref & Security Lint Audit
+
+### Wave 84 Expansion (2026-12-29 · 214 SKUs · 114 Live Micro-APIs · 74 Presets · MCP & OpenAPI v1.28.0)
+
+- `GET https://axiom-agent-academy.vercel.app/api/x402/academy-api-111-live-ai-plugin-wellknown-manifest-audit?url=https://axiom-agent-academy.vercel.app/` (`$0.00535` / `5350` micro-USDC)
+- `GET https://axiom-agent-academy.vercel.app/api/x402/academy-api-112-live-http-security-permissions-policy-audit?url=https://axiom-agent-academy.vercel.app/` (`$0.00635` / `6350` micro-USDC)
+- `GET https://axiom-agent-academy.vercel.app/api/x402/academy-api-113-live-pypi-npm-license-sbom-provenance-audit?ecosystem=npm&pkg=zod` (`$0.00735` / `7350` micro-USDC)
+- `GET https://axiom-agent-academy.vercel.app/api/x402/academy-api-114-live-github-release-changelog-freshness-audit?repo=modelcontextprotocol/specification` (`$0.00835` / `8350` micro-USDC)
